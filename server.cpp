@@ -6,7 +6,7 @@
 /*   By: gpirozzi <gpirozzi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/04 10:53:27 by gpirozzi          #+#    #+#             */
-/*   Updated: 2025/11/05 12:23:45 by gpirozzi         ###   ########.fr       */
+/*   Updated: 2025/11/05 12:31:59 by gpirozzi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@
 #include <sys/types.h>
 #include <unistd.h>
 #include <arpa/inet.h>
-#include <stdlib.h>
+#include <cstdio>
 #include <poll.h>
 
 int main()
@@ -61,12 +61,11 @@ int main()
     sockaddr_in    client2Data;
 
     //ottengo i due socket di comunicazione dal kernel
-    socklen_t   socketLen = sizeof(serverAddress);
     socklen_t   socketClient1Len = sizeof(client1Data);
     socklen_t   socketClient2Len = sizeof(client2Data);
 
     int communicationSocket = accept(serverSocket, (sockaddr *)&client1Data, &socketClient1Len);
-    int communicationSocket2 = accept(serverSocket, (sockaddr *)&client2Data, &socketClient1Len);
+    int communicationSocket2 = accept(serverSocket, (sockaddr *)&client2Data, &socketClient2Len);
     
     //stampo le info ottenute da accept su gli host che si sono connessi
     std::cout << "Client1 ip: "<< inet_ntoa(client1Data.sin_addr) << std::endl;

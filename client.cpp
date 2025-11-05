@@ -6,7 +6,7 @@
 /*   By: gpirozzi <gpirozzi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/04 11:46:57 by gpirozzi          #+#    #+#             */
-/*   Updated: 2025/11/05 11:45:21 by gpirozzi         ###   ########.fr       */
+/*   Updated: 2025/11/05 12:34:02 by gpirozzi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,7 @@
 #include <unistd.h>
 #include <arpa/inet.h>
 #include <cstdio>
+#include <cstdlib>
 
 void*    ft_reader(void* Socket)
 {   
