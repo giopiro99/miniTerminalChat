@@ -6,7 +6,7 @@
 /*   By: gpirozzi <gpirozzi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/04 10:53:27 by gpirozzi          #+#    #+#             */
-/*   Updated: 2025/11/05 12:31:59 by gpirozzi         ###   ########.fr       */
+/*   Updated: 2025/11/05 14:20:18 by gpirozzi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -77,7 +77,7 @@ int main()
     
     //buffer per i messaggi ricevuti
     char    recived[1024];
-    
+
     while (1)
     {
         // Inizializzo la struct pollfd per monitorare entrambi i socket
